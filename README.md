@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://omkarkale.me">Portfolio</a> •
   <a href="https://github.com/okkale">GitHub</a> •
-  <a href="YOUR_LINKEDIN_URL">LinkedIn</a>
+  <a href="www.linkedin.com/in/omkar-kale-391712298">LinkedIn</a>
 </p>
 
 ---
@@ -145,9 +145,9 @@ Worked on admissions lead management, CRM pipelines, automated messaging and rep
 
 I'm interested in collaborating on meaningful AI/ML projects, research opportunities and engineering challenges.
 
-🌐 Portfolio: omkarkale.me
+🌐 Portfolio: <a href="https://omkarkale.me">omkarkale.me</a>
 
-💼 LinkedIn: Add your LinkedIn profile
+💼 LinkedIn: <a href="www.linkedin.com/in/omkar-kale-391712298">Omkar_kale</a>
 
 📍 Pune, Maharashtra, India
 
