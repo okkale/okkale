@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://omkarkale.me">Portfolio</a> •
   <a href="https://github.com/okkale">GitHub</a> •
-  <a href="www.linkedin.com/in/omkar-kale-391712298">LinkedIn</a>
+  <a href="https://linkedin.com/in/omkar-kale-391712298">LinkedIn</a>
 </p>
 
 ---
