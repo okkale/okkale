@@ -147,7 +147,7 @@ I'm interested in collaborating on meaningful AI/ML projects, research opportuni
 
 🌐 Portfolio: <a href="https://omkarkale.me">omkarkale.me</a>
 
-💼 LinkedIn: <a href="www.linkedin.com/in/omkar-kale-391712298">Omkar_kale</a>
+💼 LinkedIn:  <a href="https://linkedin.com/in/omkar-kale-391712298">Connect with me</a>
 
 📍 Pune, Maharashtra, India
 
