@@ -92,13 +92,13 @@ Contributing to a multi-campus college management platform integrating academic 
 - Covers seven major institutional departments with role-based access for administrators, HODs, faculty, and students.
 - Integrates automated administrative workflows and AI-assisted institutional operations.
 
-### 5. Kyle – Browser-Based AI Assistant
+### 5. [Kyle — Browser-Based AI Assistant & Portfolio](https://github.com/okkale/kyle-ai-portfolio)
 
-Built a client-side AI assistant featuring real-time voice interaction and persistent conversational memory running directly in the visitor's browser.
+**Applied Conversational AI & Web Engineering** | [Live Demo (omkarkale.me)](https://omkarkale.me)
 
-### 6. YaatraSarthi – AI Travel Platform
+Built an interactive engineering portfolio centered around **Kyle**, a browser-based AI assistant featuring voice interaction, conversational memory, and live project walkthroughs.
 
-Developed a travel marketplace platform featuring AI-powered itinerary recommendations and QR-based digital ticketing.
+
 
 ---
 
