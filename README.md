@@ -63,7 +63,7 @@ Developed and benchmarked deep learning models for chest X-ray pneumonia classif
 
 **DOI:** [10.1109/CCGE67142.2026.11581828](https://doi.org/10.1109/CCGE67142.2026.11581828)
 
-### 2. [Temporal Transformer for Academic Risk Prediction](https://github.com/okkale/academic-predictions)
+### 2. [Temporal Transformer for Academic Risk Prediction](https://github.com/okkale/temporal-transformer-academic-risk)
 
 **Deep Learning Time-Series & Interactive Flask Dashboard**
 
