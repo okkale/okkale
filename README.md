@@ -12,16 +12,16 @@
 
 ## About Me
 
-I'm an Applied AI/ML Engineer and Computer Science undergraduate based in Pune, India, interested in building intelligent systems that solve real-world problems.
+I'm an Applied AI/ML Engineer and Computer Science undergraduate based in Pune, India, focused on building intelligent systems that solve real-world problems.
 
-My work focuses on machine learning, deep learning, explainable AI, NLP and practical LLM applications. I enjoy taking ideas from research and experimentation to working software systems.
+My work spans machine learning, deep learning, explainable AI, NLP, and practical LLM applications—taking ideas from experimentation and research to working software systems.
 
 - 🎓 Pursuing B.E. in Computer Science and Engineering (AI).
 - 💼 AI Engineering Lead at Triverse Solutions.
 - 📄 First-author IEEE CCGE 2026 research publication.
-- 🧠 Working on deep learning, LLM systems and applied AI.
-- 🔬 Interested in research-driven engineering and production AI.
-- 🌱 Continuously exploring better ways to build reliable AI systems.
+- 🧠 Building deep learning, LLM reliability, and applied AI systems.
+- 🔬 Focused on research-driven engineering and production-ready ML workflows.
+- 🌱 Continuously exploring better ways to build interpretable, reliable AI systems.
 
 ---
 
@@ -43,67 +43,62 @@ CNNs · ResNet · Transfer Learning · Image Classification · Grad-CAM · SHAP 
 
 Hugging Face · LangGraph · RAG · Prompt Engineering · Ollama · NLP · Hallucination Mitigation
 
-**Development & Tools**
+**Backend, Web & Tools**
 
-Git · GitHub · Docker · Linux · Postman · VS Code
+Flask · Git · GitHub · Docker · Linux · Postman · VS Code
 
 ---
 
 ## Featured Projects
 
-### 1. CNN-Based Pneumonia Detection with Explainable AI
+### 1. [CNN-Driven Pneumonia Detection Using Explainable AI](https://github.com/okkale/Pneumonia-detection-)
 
 **First Author | IEEE CCGE 2026**
 
-Developed and evaluated deep learning models for pneumonia detection using chest X-ray images, incorporating explainability techniques to improve model interpretability.
+Developed and benchmarked deep learning models for chest X-ray pneumonia classification while evaluating the clinical Speed-vs-Fidelity trade-off across post-hoc explainability methods.
 
-- Evaluated 21,593 chest X-ray images.
-- Achieved over 93% diagnostic accuracy.
-- Compared ResNet50V2, VGG16 and VGG19.
-- Applied Grad-CAM, LIME and SHAP for explainability.
+- Evaluated **21,593 chest X-ray images** across strict train/validation/test splits.
+- Achieved **~93% diagnostic accuracy** and **0.960 ROC-AUC** with ResNet50V2, outperforming VGG16 and VGG19.
+- Benchmarked **Grad-CAM, LIME, and KernelSHAP** (`n_samples=5000`) for localization fidelity, stability, and runtime practicality.
 
-**DOI:** 10.1109/CCGE67142.2026.11581828
+**DOI:** [10.1109/CCGE67142.2026.11581828](https://doi.org/10.1109/CCGE67142.2026.11581828)
 
-### 2. GVR – AI Fact-Checking & Hallucination Reduction
+### 2. [Temporal Transformer for Academic Risk Prediction](https://github.com/okkale/academic-predictions)
 
-**Research Manuscript**
+**Deep Learning Time-Series & Interactive Flask Dashboard**
 
-Developed a verification framework designed to identify and reduce factual errors in LLM-generated responses using trusted external sources and confidence-based verification.
+Built an attention-based Temporal Transformer framework to identify at-risk students early from longitudinal academic and Virtual Learning Environment (VLE) interaction sequences.
 
-- Reduced measured false AI answers from 46.67% to 4.67%.
-- Improved measured answer accuracy by 10.66 percentage points.
-- Reduced verification compute costs by 37.2%.
-- Evaluated across 7,549 test questions.
+- Evaluated on **32,593 OULAD student-course records** and **10.65M+ VLE interactions** under stratified 5-fold cross-validation.
+- Achieved **94.93% accuracy**, **95.06% F1-Score**, and **0.9868 ROC-AUC** (and **0.9664 ROC-AUC** by Week 8), maintaining a **0.18%** train–validation AUC gap.
+- Identified **Weeks 6–8** as the critical mid-semester intervention window via self-attention weights and built a **Flask** analytics dashboard for live student risk scoring.
 
-### 3. Temporal Transformer for Academic Risk Prediction
+### 3. GVR – AI Fact-Checking & Hallucination Reduction
 
-**Research Manuscript**
+**Applied LLM Reliability & Verification *(Private Repository)***
 
-Developed a temporal prediction approach to identify students at academic risk using longitudinal learning activity data.
+Designed a multi-step verification framework to detect and mitigate factual hallucinations in LLM outputs using external source grounding and confidence-based checks.
 
-- Evaluated across 32,593 students.
-- Analysed more than 10 million weekly study logs.
-- Achieved 94.6% accuracy and 0.93 ROC-AUC.
-- Identified Weeks 6–8 as a critical intervention window.
+- Reduced measured false AI answers from **46.67% to 4.67%**.
+- Improved measured answer accuracy by **10.66 percentage points**.
+- Reduced verification compute costs by **37.2%** across **7,549 test questions**.
 
 ### 4. TriHub ERP – Multi-Campus College Management Platform
 
-**AI Engineering | Triverse Solutions**
+**AI Engineering Lead | Triverse Solutions**
 
-Contributed to developing a multi-campus college management platform integrating academic and administrative workflows.
+Contributing to a multi-campus college management platform integrating academic and administrative workflows.
 
-- Seven major institutional departments.
-- Role-based access for administrators, HODs, faculty and students.
-- Integrated administrative workflows and AI-assisted automation.
-- Focus on scalable enterprise software architecture.
+- Covers seven major institutional departments with role-based access for administrators, HODs, faculty, and students.
+- Integrates automated administrative workflows and AI-assisted institutional operations.
 
 ### 5. Kyle – Browser-Based AI Assistant
 
-Built a browser-based AI assistant featuring voice interaction and memory, designed to run directly in the visitor's browser.
+Built a client-side AI assistant featuring real-time voice interaction and persistent conversational memory running directly in the visitor's browser.
 
 ### 6. YaatraSarthi – AI Travel Platform
 
-Developed a travel marketplace concept featuring AI-powered trip recommendations and QR-based ticketing.
+Developed a travel marketplace platform featuring AI-powered itinerary recommendations and QR-based digital ticketing.
 
 ---
 
@@ -113,19 +108,19 @@ Developed a travel marketplace concept featuring AI-powered trip recommendations
 
 *July 2025 – Present*
 
-Working on AI-powered automation and multi-campus SaaS/ERP solutions, integrating intelligent workflows into enterprise applications.
+Leading AI-powered automation and multi-campus SaaS/ERP workflows, integrating intelligent features into enterprise applications.
 
 **CRM & Automation Engineer | VOK Partners**
 
 *January 2025 – Present*
 
-Developed website infrastructure, automated lead capture and CRM follow-up workflows to improve operational efficiency.
+Built website infrastructure, automated lead capture, and CRM follow-up workflows to streamline operational efficiency.
 
 **Digital Marketing Intern & CRM Manager | NMIET**
 
 *May 2025 – September 2025*
 
-Worked on admissions lead management, CRM pipelines, automated messaging and reporting dashboards.
+Managed admissions lead pipelines, CRM tracking, automated messaging, and reporting dashboards.
 
 ---
 
@@ -143,11 +138,11 @@ Worked on admissions lead management, CRM pipelines, automated messaging and rep
 
 ## Connect With Me
 
-I'm interested in collaborating on meaningful AI/ML projects, research opportunities and engineering challenges.
+I'm open to collaborating on applied AI/ML engineering roles, research projects, and system-building challenges.
 
 🌐 Portfolio: <a href="https://omkarkale.me">omkarkale.me</a>
 
-💼 LinkedIn:  <a href="https://linkedin.com/in/omkar-kale-391712298">Connect with me</a>
+💼 LinkedIn: <a href="https://linkedin.com/in/omkar-kale-391712298">Connect with me</a>
 
 📍 Pune, Maharashtra, India
 
